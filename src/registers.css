@@ -1,0 +1,24 @@
+.rg-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 20px}
+.rg-fields>div{min-width:0}
+.rg-fields dt{font-size:12px;font-weight:bold;color:var(--muted);margin-bottom:3px}
+.rg-fields dd{white-space:pre-line}
+.rg-cells{display:grid;gap:8px}
+.rg-site{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,.9fr);align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.rg-site strong,.rg-site small{display:block}
+.rg-site small{color:var(--muted);font-size:12px}
+.rg-site b{font-family:var(--mono);font-size:14px}
+.rg-control small{font-weight:normal}
+.rg-diff{border-left:3px solid var(--accent);padding-left:12px;display:grid;gap:8px}
+.rg-diff p{margin:0;font-size:13px}
+.rg-diff del{color:var(--muted);text-decoration:none}
+.rg-diff ins{color:var(--ink);font-weight:600;text-decoration:none}
+.rg-title{flex:1 1 280px}
+.rg-head{align-items:flex-start}
+#rgPreview{white-space:pre-wrap}
+#detail.rg-detail:focus{outline-offset:3px}
+@media(max-width:610px){
+  .rg-site{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .rg-fields{grid-template-columns:minmax(0,1fr);gap:12px}
+  .rg-site .badge{justify-self:start}
+  .rg-detail.panel{padding:14px}
+}

@@ -1,0 +1,41 @@
+/* Startup groups, denser navigation, assessment notes and trace checks. */
+.starter-tabs{border-bottom:1px solid var(--line);margin:0 0 15px;gap:13px}
+.starter-tabs button{background:none;border:0;border-radius:0;border-bottom:3px solid transparent;padding:8px 4px;font-size:14px;color:var(--muted)}
+.starter-tabs button[aria-pressed=true]{color:var(--accent);border-bottom-color:var(--accent)}
+.hero .intro{margin-bottom:7px}
+.sector-cards .choice{min-height:61px;padding:7px 14px}
+.sector-cards .choice strong{font-size:16px}
+.sector-cards .choice:nth-child(5) .glyph{color:var(--warn);background:color-mix(in srgb,var(--warn) 10%,var(--paper))}
+.wizard-paths{gap:9px}
+.wizard-paths .pickbox{padding:7px 10px}
+.wizard-paths .pickbox span{margin-top:1px}
+.tabs button{font-size:14px;padding-inline:clamp(7px,1.1vw,15px);gap:7px}
+.sector-warning{margin:0 0 15px}
+.case-step{border-top:1px solid var(--line);padding:14px 0 3px}
+.case-step .tag-number{background:var(--soft);color:var(--accent);min-width:28px;min-height:28px;display:inline-grid;place-items:center;font:700 13px var(--mono);border-radius:50%}
+.case-list button{width:100%;text-align:left;justify-content:flex-start}
+.case-list button>span{min-width:0}
+.case-detail .notice p,.case-step p{margin:0}
+.case-select{min-width:0;max-width:100%}
+@media(max-width:1150px){
+ .tabs{display:grid;grid-template-columns:repeat(9,minmax(0,1fr))}
+ .tabs button{padding:7px 2px;font-size:13px;gap:3px}
+ .tabs svg{display:none}
+}
+@media(max-width:900px){
+ .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tabs button{min-height:39px;font-size:14px;gap:7px}
+ .tabs svg{display:block}
+ .wizard-paths{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:540px){
+ .tabs button{font-size:12.5px}
+ .tabs svg{display:none}
+ .starter-tabs{justify-content:space-between;gap:2px}
+ .starter-tabs button{font-size:12.5px;padding:8px 2px}
+ .wizard-paths .pickbox{padding:6px}
+ .pickbox .tick{font-size:13px;gap:4px;display:grid;grid-template-columns:18px minmax(0,1fr)}
+ .pickbox span{font-size:12px}
+ .sector-cards .choice{padding:7px}
+ .case-step .grid{grid-template-columns:1fr}
+}

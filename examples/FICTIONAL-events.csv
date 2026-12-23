@@ -1,0 +1,4 @@
+"id","type","name","at","tested","passed","approved","author","approver","idp","repo","vpn","ref"
+"REL-247","release","Release 2.4.7","2026-05-12T10:42Z","2026-05-12T10:30Z","Pass","2026-05-12T11:17Z","A. Cole","J. Wu","","","","Fictional release log 2.4.7"
+"REL-248","release","Release 2.4.8","2026-05-19T10:42Z","2026-05-19T10:30Z","Pass","2026-05-19T10:35Z","A. Cole","J. Wu","","","","Fictional release log 2.4.8"
+"EXIT-09","departure","Contractor departure","2026-05-14T09:00Z","","","","","","2026-05-14T10:00Z","2026-05-15T12:00Z","","Fictional exit ticket 09"
